@@ -1,0 +1,51 @@
+/* Full screen center */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  font-family: Arial, sans-serif;
+}
+
+/* Game container with colored background */
+.container {
+  text-align: center;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f); /* peach/orange gradient */
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.controls {
+  margin-bottom: 15px;
+}
+
+label, select, button {
+  font-size: 1rem;
+  padding: 5px 10px;
+  margin: 5px;
+}
+
+#game {
+  padding: 10px;
+}
+
+canvas {
+  border: 2px solid #333;
+  display: block;
+  margin: auto;
+}
+
+#message {
+  margin-top: 10px;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: green;
+}

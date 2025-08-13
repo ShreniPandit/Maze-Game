@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Maze Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Maze Game</h2>
+
+    <div class="controls">
+      <label for="difficulty">Select Level:</label>
+      <select id="difficulty">
+        <option value="10">Easy</option>
+        <option value="20" selected>Medium</option>
+        <option value="30">Hard</option>
+      </select>
+      <button onclick="startGame()">Start</button>
+    </div>
+
+    <div id="game">
+      <canvas id="mazeCanvas" width="400" height="400"></canvas>
+    </div>
+
+    <div id="message"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
